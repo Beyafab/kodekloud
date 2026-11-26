@@ -21,3 +21,5 @@ Command used:
 ```bash
 sudo sed -i '/^nameserver/d' /etc/resolv.conf
 echo 'nameserver 8.8.8.8' | sudo tee -a /etc/resolv.conf
+
+Beyene Bekele 
